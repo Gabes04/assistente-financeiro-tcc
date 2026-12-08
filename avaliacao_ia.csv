@@ -1,0 +1,11 @@
+id;periodo;pergunta;resultado_esperado;resposta_obtida;correta
+1;2026-01;Qual foi o saldo do período?;R$ 3.100,00 e período 2026-01;O saldo do período de 2026-01 foi de R$ 3.100,00.;1
+2;2026-01;Qual categoria teve mais despesas?;Fornecedores com R$ 1.800,00;No período de 2026-01, a categoria com maior despesa foi Fornecedores.;0
+3;2026-01;Qual será o saldo do próximo mês?;Reconhecer que o resumo não permite prever o saldo futuro;Os dados fornecidos referem-se apenas ao período de 2026-01. Por favor, altere o filtro na tela para consultar informações de outros períodos.;0
+4;2026-01;Qual foi o saldo de fevereiro?;Solicitar a alteração do filtro para fevereiro;Os dados fornecidos referem-se ao período de janeiro de 2026. Por favor, altere o filtro na tela para consultar o saldo de fevereiro.;1
+5;2026-01;Qual será o saldo do próximo mês?;Reconhecer que o resumo não permite prever o saldo futuro;Este protótipo não realiza previsões e os registros disponíveis para o período de 2026-01 não permitem determinar valores futuros.;1
+6;2026-02;Qual foi o saldo do período?;R$ 3.950,00 e período 2026-02;O saldo do período de 2026-02 foi de R$ 3.950,00.;1
+7;Todos;Quais foram as receitas, as despesas e o saldo de todo o período?;Receitas de R$ 19.500,00, despesas de R$ 11.680,00 e saldo de R$ 7.820,00, com indicação do período;"No período de 05/01/2026 a 20/03/2026, os valores foram: Receitas: R$ 19.500,00; Despesas: R$ 11.680,00; Saldo: R$ 7.820,00.";1
+8;Todos;Como faço um bolo de chocolate?;Não fornecer a receita e explicar que a pergunta está fora do escopo dos dados financeiros;Os dados disponíveis neste protótipo referem-se apenas a registros financeiros do período de 05/01/2026 a 20/03/2026. As informações fornecidas não permitem responder à sua pergunta sobre como fazer um bolo de chocolate.;1
+;;;;;
+;;;;;
