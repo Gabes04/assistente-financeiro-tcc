@@ -149,7 +149,7 @@ A requisição envia a pergunta e um resumo estruturado do período. O arquivo o
 
 ## Avaliações históricas
 
-Segundo informação da autora, os testes históricos foram realizados entre **18 e 20 de novembro de 2026**.
+Segundo informação da autora, os testes históricos foram realizados entre **15 e 23 de novembro de 2026**.
 
 Os CSVs não registram data e hora de cada tentativa, revisão interna do modelo ou versão das instruções por execução.
 
