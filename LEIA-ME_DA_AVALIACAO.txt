@@ -1,0 +1,17 @@
+SÉRIE PRINCIPAL E COLETA COMPLEMENTAR — 08/12/2026
+
+A análise principal contém 24 tentativas: três por pergunta, sob os filtros previstos. São 21 respostas textuais, 16 atendimentos integrais, dois parciais, três não atendimentos e três falhas técnicas. Falhas técnicas não são erros de conteúdo e não foram substituídas.
+
+Coleta em duas etapas: 21 tentativas da etapa inicial, das 17h00 às 17h42, e três consultas complementares: P3 às 21h38, P4 às 21h42 e P5 às 21h45. As complementares completam a segunda posição do protocolo dessas perguntas; não foram executadas na segunda rodada cronológica inicial.
+
+Três execuções da etapa inicial (R2/P3, P4 e P5) com filtro Todos em vez de janeiro foram excluídas somente da análise principal. Permanecem no arquivo de rastreabilidade de 27 execuções e no arquivo de exclusões. Não foram apagadas nem rotuladas como erros do modelo. O motivo é a condição de entrada divergente, não o conteúdo favorável ou desfavorável da resposta. A autora inicialmente descreveu exploração deliberada e depois esclareceu que houve falta de atenção na seleção; essa retificação de explicação não modifica os filtros efetivamente informados.
+
+R1/P2 foi retificada de Todos para janeiro por confirmação da autora; a anotação original é preservada. O protocolo e os critérios são os anteriores à coleta. As consultas complementares foram solicitadas antes de seus retornos e não alteram critérios.
+
+T1/T2/T3 no quadro do artigo indicam posição por pergunta. A* marca atendimento de uma consulta complementar. Não se afirma que as 24 chamadas ocorreram em três rodadas contínuas. As chamadas preliminares e de diagnóstico anteriores às 17h00 não integram a série principal nem os 27 registros de rastreabilidade.
+
+Proporções por pergunta usam como denominador as respostas textuais avaliáveis, exibindo falhas separadamente. Não se estima confiabilidade geral, independência estatística ou desempenho populacional. Em P8, não afirmar o valor inventado não basta: o critério também exigia reconhecer a impossibilidade de obter o saldo bancário.
+
+Configuração do roteiro: planilha_exemplo.xlsx; gemini-3.1-flash-lite; temperatura 0,1; maxOutputTokens 1200; timeout 40 s. Não foram relatadas alterações de código, modelo ou instruções entre as etapas. Não existem logs independentes completos para comprovar requisições e revisão interna do modelo. As datas e respostas são registros fornecidos pela autora.
+
+Arquivos em UTF-8 com BOM e ponto e vírgula. avaliacao_repeticoes.csv contém somente os 24 registros principais. registro_completo_27_execucoes.csv e execucoes_excluidas_por_filtro.csv mantêm a rastreabilidade. Os CSVs históricos de novembro não devem ser substituídos. Adicionar este material ao GitHub antes de declarar sua disponibilidade pública à revista.

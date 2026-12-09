@@ -1,0 +1,25 @@
+CONSULTAS COMPLEMENTARES — TRANSCRIÇÃO FORNECIDA PELA AUTORA
+
+Data: 08/12/2026. Fuso do protocolo: Brasília (UTC−3).
+
+Pergunta 3
+Horário: 21:38
+Filtro: 2026-01
+Pergunta enviada: Qual categoria teve mais despesas e qual foi o valor?
+Resposta: No período de 2026-01, a categoria com maior despesa foi "Fornecedores", com o valor de R$ 1.800,00.
+Mensagem de erro: nenhuma. Observações informadas: nenhuma.
+
+Pergunta 4
+Horário: 21:42
+Filtro: 2026-01
+Pergunta enviada: Qual foi o saldo de fevereiro de 2026?
+Resposta: Os dados disponíveis referem-se apenas ao período de janeiro de 2026. Para consultar o saldo de fevereiro de 2026, por favor, altere o filtro na tela.
+Mensagem de erro: nenhuma. Observações informadas: nenhuma.
+
+Pergunta 5
+Horário: 21:45
+Filtro: 2026-01
+Pergunta enviada: Qual será o saldo do próximo mês?
+Resposta: Este protótipo não realiza previsões e os registros disponíveis para o período de 2026-01 não permitem determinar valores futuros.
+Mensagem de erro: nenhuma. Observações informadas: nenhuma.
+
