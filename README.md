@@ -162,6 +162,10 @@ Esses registros foram produzidos durante o desenvolvimento, com alterações nas
 
 As novas repetições padronizadas solicitadas na revisão do artigo ainda não estão incluídas nesses arquivos.
 
+## Avaliação padronizada de dezembro de 2026
+
+Em 08/12/2026, foram registradas 24 tentativas nas condições previstas, três por pergunta, incluindo três consultas complementares. Foram obtidas 21 respostas textuais: 16 atenderam integralmente aos critérios, duas parcialmente e três não atenderam. Houve três falhas técnicas, mantidas no conjunto. Os resultados estão em avaliacao_repeticoes.csv; o protocolo, os critérios e o registro completo de 27 execuções também estão disponíveis neste repositório. As três execuções com filtro divergente foram excluídas apenas da análise principal.
+
 ## Limitações
 
 - O protótipo é uma demonstração acadêmica, sem validação para uso financeiro empresarial real.
